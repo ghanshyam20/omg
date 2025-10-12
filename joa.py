@@ -1,0 +1,12 @@
+from bank_kit import BankApp
+b = BankApp()
+b.connect(seed=True)
+b.register("u1","p1",name="Tester One",email="t1@example.com")
+b.login("u1","p1")
+a = b.create_account(type="SAVINGS", nickname="joalampellaTest")
+b.deposit(a["id"], 200)
+b.withdraw(a["id"], 50)
+print("MY ACCOUNTS:", b.list_accounts())
+print("ALL CLIENTS:", b.list_all_clients())
+b.logout()
+b.disconnect()
