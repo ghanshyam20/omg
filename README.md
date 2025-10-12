@@ -97,3 +97,4 @@ classDiagram
   BankRepository "1" o--> "*" Account : stores
   Account --> AccountType
   Account --> AccountStatus
+# omg
